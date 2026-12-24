@@ -77,18 +77,25 @@ StudentGrade
 
 Mở terminal tại thư mục gốc của dự án (`StudentGrade`) và chạy các lệnh sau:
 
+
 1. **Thiết lập hiển thị tiếng Việt (trên Windows):**
-   ```bash
-   chcp 65001
-   ```
+   * Nếu dùng **PowerShell** (mặc định trên VS Code):
+     ```powershell
+     chcp 65001
+     [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+     ```
+   * Nếu dùng **Command Prompt (CMD)**:
+     ```cmd
+     chcp 65001
+     ```
 2. **Biên dịch toàn bộ mã nguồn:**
    ```bash
    javac -encoding UTF-8 -d out src/QuanLyDiemSinhVien/*.java
    ```
 3. **Chạy chương trình chính:**
    ```bash
-   java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp out QuanLyDiemSinhVien.Main
+   java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -cp out QuanLyDiemSinhVien.Main
    ```
 4. **Chạy đo thực nghiệm hiệu năng tìm kiếm (xuất kết quả ra `bench/search_results.csv`):**
    ```bash
-   java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -cp out QuanLyDiemSinhVien.BenchmarkRunner
+   java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -cp out QuanLyDiemSinhVien.BenchmarkRunner
