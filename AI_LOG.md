@@ -1,7 +1,7 @@
 # AI_LOG – Khai báo sử dụng công cụ AI
 
 **Đồ án:** Quản lý Điểm Sinh viên (`QuanLyDiemSinhVien`)  
-**Công cụ AI đã sử dụng:** Claude (Anthropic), Gemini (Google), DeepSeek
+**Công cụ AI đã sử dụng:** Claude (Anthropic), Gemini (Google), DeepSeek                                                    
 **Nguyên tắc sử dụng:** Chỉ dùng ở mức tham khảo, giải thích kiến thức, rà soát lỗi và hỗ trợ trình bày tài liệu. Toàn bộ thiết kế, mã nguồn, số liệu thực nghiệm (`BenchmarkRunner`) và kiểm thử đều do nhóm tự đọc hiểu, biên dịch và chạy thực tế.
 
 ## Bảng ghi nhận chi tiết
